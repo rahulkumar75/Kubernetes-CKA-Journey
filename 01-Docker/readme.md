@@ -26,7 +26,7 @@ The problem is that application code alone is not always enough. The application
 
 Containers allow us to package the application together with everything required to run it:
 
-![alt text](image-1.png)
+![alt text](images/image-1.png)
 
 ```text
 Application
@@ -72,9 +72,9 @@ An alternative container platform is **Podman**.
 
 # 3. Container vs Virtual Machine
 
-![alt text](image-2.png)
+![alt text](images/image-2.png)
 
-![alt text](image-8.png)
+![alt text](images/image-8.png)
 
 
 
@@ -101,13 +101,13 @@ This makes containers generally:
 * More lightweight
 * Less resource-intensive
 
-![alt text](image-3.png)
+![alt text](images/image-3.png)
 
 ---
 
 # 4. Basic Architecture
 
-![alt text](image-5.png)
+![alt text](images/image-5.png)
 
 ## Physical Infrastructure Vs Container
 
@@ -135,7 +135,7 @@ Docker uses components such as the **Docker Engine (`dockerd`)** to manage conta
 
 Docker's basic workflow is:
 
-![alt text](image-6.png)
+![alt text](images/image-6.png)
 
 ### 1. Build
 
@@ -165,7 +165,7 @@ docker run username/my-app:latest
 ---
 
 # 6. Docker Architecture
-![alt text](image-7.png)
+![alt text](images/image-7.png)
 The important components are:
 
 ### Dockerfile
