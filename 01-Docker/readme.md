@@ -13,7 +13,7 @@ An application may work correctly in **development and testing**, but fail when 
 3. Different libraries or versions
 4. Differences between environments
 
-![alt text](image.png)
+![alt text](images/image.png)
 
 
 This often leads to:
