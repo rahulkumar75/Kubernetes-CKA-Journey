@@ -54,7 +54,8 @@ Both can run inside the same Pod and share storage and networking.
 
 Kubernetes follows a distributed architecture with two major parts:
 
-![Uploading image.png…]()
+<img width="984" height="676" alt="image" src="https://github.com/user-attachments/assets/1ddb556a-fca3-45f0-bd2d-f8314d35958f" />
+
 
 
 1. **Control Plane (Master Node):** Manages and controls the Kubernetes cluster.
